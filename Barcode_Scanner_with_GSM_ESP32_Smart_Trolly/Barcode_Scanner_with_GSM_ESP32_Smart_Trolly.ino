@@ -22,7 +22,7 @@ HardwareSerial GsmSerial(1);      // GSM Module: Customized to use Pin 4 and Pin
 LiquidCrystal_I2C lcd(0x27, 16, 2);  // Adjust address if needed
 
 // --- TARGET PHONE NUMBER FOR RECEIVING SMS ---
-const char* target_phone = "+919975617490"; // Replace with your target mobile number
+const char* target_phone = "+91xxxxxxxxxx"; // Replace with your target mobile number
 
 String barcode = "";
 unsigned long current = 0;
